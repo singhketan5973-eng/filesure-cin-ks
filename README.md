@@ -1,3 +1,7 @@
+**Live Demo:** https://filesure-cin-ks.vercel.app
+
+**GitHub Repository:** https://github.com/singhketan5973-eng/filesure-cin
+
 # FileSure CIN / LLPIN Checker
 
 A professional corporate identifier validation dashboard built with React, Vite and JavaScript.
