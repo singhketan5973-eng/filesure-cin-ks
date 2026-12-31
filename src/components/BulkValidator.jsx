@@ -3,6 +3,8 @@ import { Download, ListChecks, RotateCcw } from 'lucide-react';
 import { MAX_ENTRIES, parseLines, summarize, toCsv, validateBulk } from '../utils/bulk.js';
 import './BulkValidator.css';
 import { saveToHistory } from '../utils/history.js';
+import ResultFilters from './ResultFilters.jsx';
+import { DEFAULT_VIEW, applyView } from '../utils/resultView.js';
 
 export default function BulkValidator({ onStatsChange }) {
   const [text, setText] = useState('');
@@ -10,10 +12,13 @@ export default function BulkValidator({ onStatsChange }) {
   const [message, setMessage] = useState('');
   const count = parseLines(text).length;
   const duplicates = rows.filter((row) => row.duplicate).length;
+  const [view, setView] = useState(DEFAULT_VIEW);
+  const visible = applyView(rows, view);
 
   const update = (nextRows, nextMessage = '') => {
     setRows(nextRows);
     setMessage(nextMessage);
+    setView(DEFAULT_VIEW);
     onStatsChange(summarize(nextRows));
   };
 
@@ -84,10 +89,19 @@ return update(nextRows);
         <p className="bulk__summary" role="status">
           {rows.length > 0 && `${rows.length} checked, ${duplicates} flagged as duplicates.`}
         </p>
+        {rows.length > 0 && (
+  <ResultFilters
+    view={view}
+    onChange={setView}
+    onReset={() => setView(DEFAULT_VIEW)}
+    shown={visible.length}
+    total={rows.length}
+  />
+)}
 
         {rows.length > 0 && (
           <ul className="bulk__list">
-            {rows.map((row) => (
+            {visible.map((row) => (
               <li key={row.line} className="bulk__row">
                 <div className="bulk__head">
                   <span className="bulk__line">Line {row.line}</span>
