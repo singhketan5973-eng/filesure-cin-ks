@@ -31,7 +31,7 @@ The documented development process covers:
 
 - Automated tests: 64 passed.
 - Production build: Successful.
-- GitHub repository: [singhketan5973-eng/filesure-cin](https://github.com/singhketan5973-eng/filesure-cin).
+- GitHub repository: https://github.com/singhketan5973-eng/filesure-cin-ks
 
 ## Note
 
