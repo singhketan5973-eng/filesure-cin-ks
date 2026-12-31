@@ -186,7 +186,7 @@ The following Git operations were completed:
 
 **Public GitHub repository:**
 
-https://github.com/singhketan5973-eng/filesure-cin
+https://github.com/singhketan5973-eng/filesure-cin-ks
 
 The remote `main` branch was successfully created and configured to track `origin/main`.
 
