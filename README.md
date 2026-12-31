@@ -45,7 +45,7 @@ FileSure CIN / LLPIN Checker helps users validate the structure and format of In
 Clone the repository:
 
 ```bash
-git clone https://github.com/singhketan5973-eng/filesure-cin
+git clone https://github.com/singhketan5973-eng/filesure-cin-ks
 ```
 
 Navigate into the project directory:
