@@ -123,7 +123,7 @@ This document records the important technical and architectural decisions made d
 
 **Verification:** The project was committed locally and successfully pushed to the public GitHub repository.
 
-Repository: https://github.com/singhketan5973-eng/filesure-cin
+Repository: https://github.com/singhketan5973-eng/filesure-cin-ks
 
 ## 12. Scope and Validation Limitations
 
