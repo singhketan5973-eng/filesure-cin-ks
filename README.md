@@ -1,6 +1,6 @@
 **Live Demo:** https://filesure-cin-ks.vercel.app
 
-**GitHub Repository:** https://github.com/singhketan5973-eng/filesure-cin
+**GitHub Repository:** https://github.com/singhketan5973-eng/filesure-cin-ks
 
 # FileSure CIN / LLPIN Checker
 
